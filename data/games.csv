@@ -66655,11 +66655,11 @@ date,time_control,time_class,rated,rules,color,my_rating,opp_rating,opp_username
 
 1. e4 {[%clk 0:09:59.1]} 1... c6 {[%clk 0:09:58]} 2. Bc4 {[%clk 0:09:58.4]} 2... d5 {[%clk 0:09:57.2]} 3. exd5 {[%clk 0:09:57.3]} 3... cxd5 {[%clk 0:09:56.5]} 4. Bb3 {[%clk 0:09:56.5]} 4... Nc6 {[%clk 0:09:54.8]} 5. Nc3 {[%clk 0:09:55.9]} 5... Nf6 {[%clk 0:09:52.8]} 6. Nf3 {[%clk 0:09:55.3]} 6... e5 {[%clk 0:09:51.1]} 7. d3 {[%clk 0:09:53.4]} 7... d4 {[%clk 0:09:49.8]} 8. Ne4 {[%clk 0:09:50.4]} 8... Nxe4 {[%clk 0:09:48]} 9. dxe4 {[%clk 0:09:49.4]} 9... Bg4 {[%clk 0:09:46.2]} 10. h3 {[%clk 0:09:47.4]} 10... Bxf3 {[%clk 0:09:44.6]} 11. Qxf3 {[%clk 0:09:46.3]} 11... Qf6 {[%clk 0:09:42.8]} 12. Qxf6 {[%clk 0:09:44.4]} 12... gxf6 {[%clk 0:09:41.7]} 13. f4 {[%clk 0:09:37.2]} 13... O-O-O {[%clk 0:09:38]} 14. fxe5 {[%clk 0:09:33.7]} 14... fxe5 {[%clk 0:09:36.6]} 15. Bg5 {[%clk 0:09:32]} 15... Rd7 {[%clk 0:09:30.1]} 16. Bf6 {[%clk 0:09:28.9]} 16... Rg8 {[%clk 0:09:26.7]} 17. O-O {[%clk 0:09:27.2]} 17... Bg7 {[%clk 0:09:25]} 18. Bg5 {[%clk 0:09:17.6]} 18... f6 {[%clk 0:09:22.7]} 19. Bd2 {[%clk 0:09:15]} 19... h5 {[%clk 0:09:05]} 20. Bxg8 {[%clk 0:09:12.8]} 20... Nb4 {[%clk 0:08:51.2]} 21. Bxb4 {[%clk 0:09:10.2]} 21... a5 {[%clk 0:08:49.9]} 22. Be6 {[%clk 0:09:08.2]} 22... axb4 {[%clk 0:08:48]} 23. Bxd7+ {[%clk 0:09:07]} 23... Kxd7 {[%clk 0:08:47.1]} 24. a3 {[%clk 0:09:03.2]} 24... bxa3 {[%clk 0:08:45.2]} 25. Rxa3 {[%clk 0:09:01.8]} 25... b5 {[%clk 0:08:43.7]} 26. Ra7+ {[%clk 0:08:59.6]} 26... Kc6 {[%clk 0:08:41.5]} 27. Rxg7 {[%clk 0:08:57.9]} 27... Kc5 {[%clk 0:08:40.2]} 28. Rg6 {[%clk 0:08:56.7]} 28... b4 {[%clk 0:08:38.9]} 29. Rgxf6 {[%clk 0:08:55.3]} 29... Kc4 {[%clk 0:08:37.9]} 30. b3+ {[%clk 0:08:52.7]} 30... Kc3 {[%clk 0:08:36.4]} 31. R1f2 {[%clk 0:08:49.4]} 31... d3 {[%clk 0:08:33]} 32. R6f3 {[%clk 0:08:45.1]} 32... h4 {[%clk 0:08:26.8]} 33. Rxd3+ {[%clk 0:08:43.9]} 33... Kb2 {[%clk 0:08:25]} 34. c4+ {[%clk 0:08:40.8]} 34... Ka3 {[%clk 0:08:23.9]} 35. c5 {[%clk 0:08:35.3]} 1/2-1/2
 ",https://www.chess.com/game/live/188101276510,8/8/8/2P1p3/1p2P2p/kP1R3P/5RP1/6K1 b - - 0 35,,US,United States,draw,-2,False
-2026-11-26 23:44:13,600,rapid,True,chess,black,881,895,lionelmessi93636,checkmated,https://www.chess.com/openings/Caro-Kann-Defense-Modern-Variation,313,161,0:09:50,0:04:01.8,"[Event ""Live Chess""]
+2026-11-26 23:44:13,600,rapid,True,chess,black,881,895,KazGoski,checkmated,https://www.chess.com/openings/Caro-Kann-Defense-Modern-Variation,313,161,0:09:50,0:04:01.8,"[Event ""Live Chess""]
 [Site ""Chess.com""]
 [Date ""2026.11.26""]
 [Round ""-""]
-[White ""lionelmessi93636""]
+[White ""KazGoski""]
 [Black ""daniyal_ar""]
 [Result ""1-0""]
 [CurrentPosition ""8/7Q/8/8/5K1k/8/8/8 b - - 18 81""]
@@ -66671,7 +66671,7 @@ date,time_control,time_class,rated,rules,color,my_rating,opp_rating,opp_username
 [WhiteElo ""895""]
 [BlackElo ""881""]
 [TimeControl ""600""]
-[Termination ""lionelmessi93636 won by checkmate""]
+[Termination ""KazGoski won by checkmate""]
 [StartTime ""23:31:00""]
 [EndDate ""2026.11.26""]
 [EndTime ""23:44:13""]
