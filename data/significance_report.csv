@@ -1,20 +1,22 @@
 time_class,country,n_games,mean_delta,p_raw,n_tests_this_run,bonferroni_alpha,significant_after_correction
-blitz,Brazil,45,-0.1299,0.0323,16,0.00313,False
-blitz,Mexico,30,0.1641,0.0614,16,0.00313,False
-blitz,Türkiye,40,-0.0932,0.1593,16,0.00313,False
-blitz,Italy,27,0.0978,0.3091,16,0.00313,False
-blitz,India,138,-0.0257,0.3162,16,0.00313,False
-blitz,Egypt,24,-0.082,0.3423,16,0.00313,False
-blitz,France,71,0.058,0.3812,16,0.00313,False
-blitz,United Kingdom,51,0.0637,0.4002,16,0.00313,False
-blitz,Canada,33,-0.0444,0.4857,16,0.00313,False
-blitz,Spain,27,-0.0484,0.5176,16,0.00313,False
-blitz,Indonesia,65,0.0418,0.5942,16,0.00313,False
-blitz,United States,225,-0.0035,0.6001,16,0.00313,False
-blitz,Philippines,43,-0.0141,0.7219,16,0.00313,False
-blitz,Russian Federation,24,0.0235,0.9003,16,0.00313,False
-blitz,Australia,18,0.0205,0.9346,16,0.00313,False
-blitz,Germany,35,0.0143,0.9707,16,0.00313,False
+blitz,Brazil,45,-0.1299,0.0341,18,0.00278,False
+blitz,Mexico,30,0.1641,0.059,18,0.00278,False
+blitz,Türkiye,40,-0.0932,0.1653,18,0.00278,False
+blitz,India,140,-0.0322,0.2522,18,0.00278,False
+blitz,Italy,27,0.0978,0.301,18,0.00278,False
+blitz,Egypt,24,-0.082,0.35,18,0.00278,False
+blitz,France,71,0.058,0.3663,18,0.00278,False
+blitz,Colombia,15,-0.0889,0.4384,18,0.00278,False
+blitz,United Kingdom,52,0.0533,0.4825,18,0.00278,False
+blitz,Canada,33,-0.0444,0.4975,18,0.00278,False
+blitz,Spain,27,-0.0484,0.5281,18,0.00278,False
+blitz,Poland,15,-0.0654,0.5355,18,0.00278,False
+blitz,Indonesia,65,0.0418,0.5764,18,0.00278,False
+blitz,Russian Federation,23,0.0439,0.7325,18,0.00278,False
+blitz,Philippines,43,-0.0141,0.7377,18,0.00278,False
+blitz,United States,227,0.0004,0.7388,18,0.00278,False
+blitz,Australia,18,0.0205,0.924,18,0.00278,False
+blitz,Germany,35,0.0143,0.9557,18,0.00278,False
 rapid,Netherlands,20,0.2015,0.0569,21,0.00238,False
 rapid,Indonesia,59,-0.0877,0.0907,21,0.00238,False
 rapid,Mexico,20,0.1841,0.1009,21,0.00238,False
