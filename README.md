@@ -7,9 +7,9 @@ GitHub Actions.
 The API: https://api.chess.com/pub/player/{username}/games/archives gives you a list of monthly archive URLs, each returning full PGNs with clock times if you played with a clock.
 
 <!-- STATS:START -->
-### Last updated: 2026-12-22 13:57 UTC
+### Last updated: 2026-12-23 13:45 UTC
 
-**Dataset:** 2877 rated games, 2023-02-16 to 2026-12-22
+**Dataset:** 2883 rated games, 2023-02-16 to 2026-12-23
 
 **Statistically flagged countries this run** (Bonferroni-corrected within this run's test set —
 does *not* correct across repeated daily runs; see notes in `chess_analytics/stats.py`):
@@ -19,11 +19,11 @@ _No country crosses the Bonferroni-corrected significance threshold this run —
 **Session fatigue** (does performance decline the longer you play in one sitting? —
 sessions inferred from time gaps, see `chess_analytics/sessions.py`):
 
-Based on 1762 inferred sessions, 2877 games. Position-vs-performance correlation: ρ=-0.036, p=0.0546 — not distinguishable from no trend. First game of session vs. later games: later games score worse by 0.038 on average, p=0.0294 — a statistically real step-change. _Both tests use α=0.05 uncorrected for this specific comparison — treat a single borderline p-value as a lead to watch over time, not a confirmed effect, same caveat as the country analysis._
+Based on 1765 inferred sessions, 2883 games. Position-vs-performance correlation: ρ=-0.0358, p=0.0557 — not distinguishable from no trend. First game of session vs. later games: later games score worse by 0.038 on average, p=0.0305 — a statistically real step-change. _Both tests use α=0.05 uncorrected for this specific comparison — treat a single borderline p-value as a lead to watch over time, not a confirmed effect, same caveat as the country analysis._
 
 **Peak rating** (see `chess_analytics/milestones.py` — this is a moving target, updates as new games are added):
 
-- **Blitz**: peak rating **917**, reached after 1068 of 1452 rated games, on 2026-10-06 — you've since come back down from it
+- **Blitz**: peak rating **917**, reached after 1068 of 1458 rated games, on 2026-10-06 — you've since come back down from it
 - **Rapid**: peak rating **986**, reached after 1171 of 1410 rated games, on 2026-04-16 — you've since come back down from it
 
 
